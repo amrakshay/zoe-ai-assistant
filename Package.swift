@@ -14,7 +14,7 @@ let package = Package(
         // ONNX Runtime 1.24.2, vendored: the upstream package repository is gone (see vendor/…/Package.swift).
         .package(path: "vendor/onnxruntime-swift-package-manager"),
         // WhisperKit (MIT) for speech-to-text; same version as the CLI used in the F04 tests.
-        .package(url: "https://github.com/argmaxinc/argmax-oss-swift", exact: "1.1.1"),
+        .package(url: "https://github.com/argmaxinc/argmax-oss-swift", exact: "1.2.0"),
     ],
     targets: [
         // UI-free logic: core link, framing, supervision. Everything here is testable from the self-test.
